@@ -10,9 +10,8 @@ The Arduino Pro Mini communicates via serial communication with a Wemos D1 Mini,
 in Python and uses Matplotlib for real-time visualization of the J-V-curve and power generation. It takes care of tweeting the results, cloud communication, and sticker printing.
 
 ## Hardware Components
-The whole setup has been selected to be portable, relatively cheap, and flexible. All of the selected components are replacable with other standard components, or can be integrated into an existing infrastructure. In a **minimal setup**, you could just use the BerryMetre with an existing WiFi and the receiver script running on a local computer. In a **full setup** you have a portable router, a dedicated measurement and visualisation PC, a big red button, a label printer, as well as Twitter and website integration. Oh, and you can control the light intensity and colour temperature of the lamp with gestures controlled by a Leap motion controller.
+The whole setup has been selected to be flexible, portable, and relatively cheap. All of the selected components are replaceable with other standard components, or can be integrated into an existing infrastructure. In a **minimal setup**, you could just use the BerryMetre in Access Point mode and the receiver script running on a local computer. In a **full setup** you have a portable router, a dedicated measurement and visualisation PC, a big red button, a label printer, as well as Twitter and website integration, but also anything in between a full setup and a minimal setup is possible. Oh, and you can control the light intensity and colour temperature of the lamp with gestures controlled by a Leap motion controller.
 
 ## Licenses
 - GNU General Public License v3.0 - used for source code developed for the BerryMetre
 - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) - used for design and related files of the PCBs 
-
