@@ -1,4 +1,4 @@
-Here is a video-summary on how to make your own BerryMetre, just click on the picture to open a short one-minute youtube video: 
+Here is a quick one minute video-summary on how to make your own BerryMetre, just click on the picture to watch the youtube video: 
 
 [![Making a BerryMetre](https://img.youtube.com/vi/dZz_GExXVw8/0.jpg)](https://www.youtube.com/watch?v=dZz_GExXVw8)
 
