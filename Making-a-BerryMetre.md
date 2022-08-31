@@ -1,4 +1,6 @@
-Here is a video-summary on how to make your own BerryMetre: [![Making a BerryMetre](https://img.youtube.com/vi/dZz_GExXVw8/0.jpg)](https://www.youtube.com/watch?v=dZz_GExXVw8)
+Here is a video-summary on how to make your own BerryMetre, just click on the picture to open a short one-minute youtube video: 
+
+[![Making a BerryMetre](https://img.youtube.com/vi/dZz_GExXVw8/0.jpg)](https://www.youtube.com/watch?v=dZz_GExXVw8)
 
 Components recommended for a BerryMetre:
 * 1x Wemos D1 Mini
