@@ -1,0 +1,29 @@
+All instructions assume that you have prepared all the hardware components
+# Prepare the BerryPiGateway on a Linux Desktop
+The following instructions assume that you are working on a Linux-based desktop computer and have 
+the [rpi-imager](https://github.com/raspberrypi/rpi-imager) installed. If you want to ssh into the 
+prepared Raspberry Pi, you have to replace the ssh-keys the firstrun.sh file [here](https://github.com/freitaglab/BerryMetre/blob/5a83019edbf2ec623bf017854e5ef83fa2c51d82/BerryPiGateway/firstrun.sh#L15) and [here](https://github.com/freitaglab/BerryMetre/blob/5a83019edbf2ec623bf017854e5ef83fa2c51d82/BerryPiGateway/firstrun.sh#L18).
+
+**ATTENTION:** Make sure to use the correct device to prepare the image. In this example, the SD card is available under */dev/sdb*
+```
+cd BerryPiGateway
+sudo ./prepareimage.sh /dev/sdb
+
+```
+## Prepare the Raspberry Pi (bootstrapping)
+* Remove the SD card from the card reader
+* Insert the SD card into the Raspberry Pi
+* Connect the Raspberry Pi to the local network
+* Power up the Raspberry Pi and wait until it has been prepared
+
+Optionally, you can connect the Raspberry Pi to a screen, and connect a keyboard and a mouse.
+
+Make sure that you can ssh into the Raspberry Pi, which will be named *berrygateway*:
+```
+ssh berrycells@berrygateway
+```
+Logout from the Pi and execute ansible to provision the BerryPiGateway
+```
+ansible-playbook -i inventory.yaml playbooks/pb_bootstrap_gateway.yaml
+```
+This process will take a few minutes, since it updates the Raspberry Pi to the newest version, installs all required packages including the window manager and a wifi hotspot.
