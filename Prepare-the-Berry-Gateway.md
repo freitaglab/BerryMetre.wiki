@@ -1,8 +1,4 @@
-All instructions assume that you have prepared all the hardware components
-# Prepare the BerryPiGateway on a Linux Desktop
-The following instructions assume that you are working on a Linux-based desktop computer and have 
-the [rpi-imager](https://github.com/raspberrypi/rpi-imager) installed. If you want to ssh into the 
-prepared Raspberry Pi, you have to replace the ssh-keys the firstrun.sh file [here](https://github.com/freitaglab/BerryMetre/blob/5a83019edbf2ec623bf017854e5ef83fa2c51d82/BerryPiGateway/firstrun.sh#L15) and [here](https://github.com/freitaglab/BerryMetre/blob/5a83019edbf2ec623bf017854e5ef83fa2c51d82/BerryPiGateway/firstrun.sh#L18).
+All instructions assume that you have prepared the hardware components, which in this case would be a Raspberry Pi 3B+ or later. We also assume that you are using a Linux computer that you are familiar with. Prerequisite is to have the [rpi-imager](https://github.com/raspberrypi/rpi-imager) and  installed [Ansible](https://docs.ansible.com/). In order to ssh into the prepared Raspberry Pi, you have to replace the ssh-keys in the firstrun.sh file [here](https://github.com/freitaglab/BerryMetre/blob/5a83019edbf2ec623bf017854e5ef83fa2c51d82/BerryPiGateway/firstrun.sh#L15) and [here](https://github.com/freitaglab/BerryMetre/blob/5a83019edbf2ec623bf017854e5ef83fa2c51d82/BerryPiGateway/firstrun.sh#L18).
 
 **ATTENTION:** Make sure to use the correct device to prepare the image. In this example, the SD card is available under */dev/sdb*
 ```
