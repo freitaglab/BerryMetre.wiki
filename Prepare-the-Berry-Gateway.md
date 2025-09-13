@@ -44,3 +44,4 @@ sudo pishrink.sh pigateway.img pigateway.shrink.img
 ```
 sudo dd if=pigateway.shrink.img of=/dev/sda bs=1024k status=progress
 ```
+Insert the SD card into your Raspberry Pi and boot the system once. This will resize the Raspberry Pi image to the size of the SD card and reboot into the prepared image.
