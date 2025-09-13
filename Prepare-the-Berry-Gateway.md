@@ -23,3 +23,24 @@ Logout from the Pi and execute ansible to provision the BerryPiGateway
 ansible-playbook -i inventory.yaml playbooks/pb_bootstrap_gateway.yaml
 ```
 This process will take a few minutes, since it updates the Raspberry Pi to the newest version, installs all required packages including the window manager and a wifi hotspot.
+
+## Save and shrink a Berry Gateway image
+If you are happy with an image, you might want to save some time and just create an image of the SD card. To do so, download [pishrink](https://github.com/Drewsif/PiShrink/blob/master/pishrink.sh) and follow these steps:
+
+1. Insert the master SD card into the SD card reader
+2. Note the device name of the SD card reader, e.g. /dev/sda
+3. Determine the most recent version of the OS image
+4. Execute dd and pishrink as below
+```
+sudo dd if=/dev/sda of=pigateway.img bs=1024k status=progress
+sudo pishrink.sh pigateway.img pigateway.shrink.img
+```
+
+## Flash a shrinked Berry Gateway image onto an SD card
+1. Insert a new SD card into the SD card reader
+2. Note the device name of the SD card reader, e.g. /dev/sda
+3. Note the name of the master image, e.g. pigateway.shrink.img
+4. Execute the command below
+```
+sudo dd if=pigateway.shrink.img of=/dev/sda bs=1024k status=progress
+```
